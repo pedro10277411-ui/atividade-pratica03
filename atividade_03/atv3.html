@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            display: flex;
+            height: 100vh;
+        }
+
+        .menu {
+            width: 150px;
+            background: rgb(29, 28, 28);
+        }
+
+        .main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header {
+            background: rgb(255, 5, 5);
+            padding: 10px;
+        }
+
+        .linha1 {
+            display: flex;
+        }
+
+        .linha1 div {
+            flex: 1;
+            background: rgb(4, 156, 245);
+            margin: 5px;
+        }
+
+        .linha2 {
+            display: flex;
+            flex: 2;
+            height: 100px;
+        }
+
+        .maior {
+            flex: 2;
+            background: rgb(219, 238, 5);
+            margin: 10px;
+        }
+
+        .menor {
+            flex: 1;
+            background: rgb(9, 244, 80);
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="menu">Menu</div>
+
+    <div class="main">
+        <div class="header"></div>
+
+        <div class="linha1">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+        </div>
+
+        <div class="linha2">
+            <div class="maior">01</div>
+            <div class="menor">02</div>
+        </div>
+    </div>
+
+</body>
+
+</html>

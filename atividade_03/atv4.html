@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Atividade 4</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* topo */
+        .header {
+            background: red;
+            color: white;
+            padding: 10px;
+        }
+
+        /* abas */
+        .nav {
+            display: flex;
+        }
+
+        .tab {
+            flex: 1;
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        /* conteúdo */
+        .content {
+            flex: 1;
+            display: flex;
+            flex-wrap: wrap;
+            gap: px;
+            padding: 15px;
+        }
+
+        /* caixas */
+        .box {
+            flex: 1;
+            min-width: 40%;
+            height: 80px;
+            background: lime;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="header">titulo</div>
+
+    <div class="nav">
+        <div class="tab">caixa 1</div>
+        <div class="tab">caixa 2</div>
+    </div>
+
+    <div class="content">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+
+</body>
+
+</html>
